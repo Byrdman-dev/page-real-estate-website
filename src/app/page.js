@@ -18,7 +18,7 @@ export default function Home() {
       */}
 
       {/* Hero Section */}
-      <section className="relative min-h-[50vh] sm:min-h-[65vh] lg:min-h-[85vh] flex items-center justify-center overflow-hidden">
+      <section className="border-accent-top relative min-h-[50vh] sm:min-h-[65vh] lg:min-h-[85vh] flex items-center justify-center overflow-hidden">
         <Image
           src={withBasePath("/house_interior2.jpg")}
           alt="Bright, modern kitchen interior"
@@ -75,7 +75,7 @@ export default function Home() {
           {/* Testimonial Cards Grid */}
           <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
             {/* First Testimonial */}
-            <div className="bg-white p-6 sm:p-8 rounded-2xl shadow-lg border border-silver-light/50">
+            <div className="bg-white p-6 sm:p-8 rounded-2xl shadow-lg border border-brand">
               <div className="text-center">
                 <div className="mb-6">
                   <svg className="w-12 h-12 text-brand mx-auto mb-4" fill="currentColor" viewBox="0 0 24 24">
@@ -100,7 +100,7 @@ export default function Home() {
             </div>
 
             {/* Second Testimonial */}
-            <div className="bg-white p-6 sm:p-8 rounded-2xl shadow-lg border border-silver-light/50">
+            <div className="bg-white p-6 sm:p-8 rounded-2xl shadow-lg border border-brand">
               <div className="text-center">
                 <div className="mb-6">
                   <svg className="w-12 h-12 text-brand mx-auto mb-4" fill="currentColor" viewBox="0 0 24 24">
