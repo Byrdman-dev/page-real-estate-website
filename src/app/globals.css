@@ -27,3 +27,27 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans), Arial, Helvetica, sans-serif;
 }
+
+/* Thick two-tone accent border: brand purple with a silver stripe beneath.
+   Drawn as an overlay so it stays visible above photos and shadows.
+   The element it's applied to must be positioned (e.g. `relative`). */
+.border-accent-top {
+  padding-top: 12px;
+}
+.border-accent-top::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 12px;
+  background: linear-gradient(
+    to bottom,
+    var(--brand) 0,
+    var(--brand) 8px,
+    var(--silver) 8px,
+    var(--silver) 12px
+  );
+  z-index: 20;
+  pointer-events: none;
+}
